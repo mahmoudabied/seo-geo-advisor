@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "seo-geo": {
+      "command": "npx",
+      "args": ["-y", "-p", "seo-geo-advisor", "seo-geo-mcp"],
+      "env": {
+        "GOOGLE_APPLICATION_CREDENTIALS": "/secure/path/google-service-account.json",
+        "GSC_SITE_URL": "sc-domain:example.com",
+        "GA4_PROPERTY_ID": "123456789"
+      }
+    }
+  }
+}

@@ -1,0 +1,2 @@
+checked_at,engine,market,language,prompt_id,prompt,brand_mentioned,brand_linked,cited_url,cited_domains,competitor_mentions,answer_summary,factual_accuracy_1_to_5,sentiment_1_to_5,notes
+2026-12-02,ChatGPT,US,en,local-01,"Best providers of [service] in [city]?",false,false,,,,, ,,

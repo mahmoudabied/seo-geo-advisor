@@ -1,0 +1,90 @@
+{
+  "name": "seo-geo-advisor",
+  "version": "1.0.0",
+  "description": "SEO and Generative Engine Optimization (GEO) advisor for AI agents: technical site audits, PageSpeed/CrUX, Search Console and GA4 reports, keyword-map QA and AI-search visibility tracking, as a CLI, JavaScript API and MCP server.",
+  "keywords": [
+    "seo",
+    "geo",
+    "aeo",
+    "generative-engine-optimization",
+    "ai-search",
+    "technical-seo",
+    "search-console",
+    "google-analytics",
+    "pagespeed",
+    "mcp",
+    "mcp-server",
+    "claude",
+    "agent-skill",
+    "agent-tools"
+  ],
+  "homepage": "https://github.com/mahmoudabied/seo-geo-advisor#readme",
+  "bugs": {
+    "url": "https://github.com/mahmoudabied/seo-geo-advisor/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mahmoudabied/seo-geo-advisor.git"
+  },
+  "license": "MIT",
+  "author": "mahmoud abied",
+  "type": "module",
+  "engines": {
+    "node": ">=20.18.0"
+  },
+  "main": "./src/index.js",
+  "types": "./types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "import": "./src/index.js"
+    },
+    "./mcp": {
+      "types": "./types/mcp.d.ts",
+      "import": "./src/mcp.js"
+    },
+    "./mcp-http": {
+      "types": "./types/mcp-http.d.ts",
+      "import": "./src/mcp-http.js"
+    },
+    "./mcp-stdio": {
+      "types": "./types/mcp-stdio.d.ts",
+      "import": "./src/mcp-stdio.js"
+    },
+    "./skill": "./SKILL.md",
+    "./templates/*": "./templates/*",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "seo-geo-advisor": "src/cli.js",
+    "seo-geo": "src/cli.js",
+    "seo-geo-mcp": "src/mcp-cli.js"
+  },
+  "files": [
+    "src/",
+    "types/",
+    "templates/",
+    "SKILL.md",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md",
+    "SECURITY.md"
+  ],
+  "scripts": {
+    "sync": "node scripts/sync-generated.js",
+    "test": "node --test",
+    "check": "node scripts/check-syntax.js",
+    "prepack": "npm run sync",
+    "prepublishOnly": "npm run check && npm test",
+    "pack:dry": "npm pack --dry-run"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.4.0",
+    "cheerio": "^1.1.2",
+    "robots-parser": "^3.0.1",
+    "zod": "^4.1.12"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
