@@ -76,6 +76,7 @@
     "check": "node scripts/check-syntax.js",
     "prepack": "npm run sync",
     "prepublishOnly": "npm run check && npm test",
+    "version": "npm run sync && git add src/lib/skill.js src/lib/package-info.js",
     "pack:dry": "npm pack --dry-run"
   },
   "dependencies": {
