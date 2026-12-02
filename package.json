@@ -1,6 +1,6 @@
 {
   "name": "seo-geo-advisor",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "SEO and Generative Engine Optimization (GEO) advisor for AI agents: technical site audits, PageSpeed/CrUX, Search Console and GA4 reports, keyword-map QA and AI-search visibility tracking, as a CLI, JavaScript API and MCP server.",
   "keywords": [
     "seo",
